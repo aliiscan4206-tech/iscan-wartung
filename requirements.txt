@@ -1,0 +1,6 @@
+streamlit
+reportlab
+qrcode
+pillow
+streamlit-drawable-canvas
+streamlit_qrcode_scanner
